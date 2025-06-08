@@ -10,7 +10,7 @@ Each module is solar-powered, and the system is designed to maximize thermal + m
 
 ---
 
-## 🌐 System Flow Diagram
+## System Flow Diagram
 
 ```mermaid
 flowchart TD
@@ -45,7 +45,6 @@ flowchart TD
     NonPotable --> Soil
 
 ———-
----
 
 ## 🔄 Integration Highlights
 
