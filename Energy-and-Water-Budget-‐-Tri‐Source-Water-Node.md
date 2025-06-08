@@ -1,4 +1,4 @@
-# 📊 Energy & Water Budget — Tri-Source Water Node™
+# 📊 Energy and Water Budget – Tri-Source Water Node
 
 This page documents the daily energy consumption and water output targets for the integrated Tri-Source Water Node system, based on field-validated benchmarks and real-world solar availability in arid and coastal regions.
 
@@ -37,7 +37,7 @@ This page documents the daily energy consumption and water output targets for th
 | **Total Daily Use**       | **~7.0 kWh/day**     |
 | **Solar Headroom**        | ~15–20 kWh/day       |
 
-> Note: Up to 5x energy surplus available during peak sun for buffering, backup, or expanded output.
+> Note: Up to 5× energy surplus available during peak sun for buffering, backup, or expanded output.
 
 ---
 
@@ -53,7 +53,7 @@ This page documents the daily energy consumption and water output targets for th
 
 ---
 
-## 🔁 Storage Guidelines
+## 🔋 Storage Guidelines
 
 - **Battery**:  
   - Size: 15–20 kWh usable (LiFePO₄)  
