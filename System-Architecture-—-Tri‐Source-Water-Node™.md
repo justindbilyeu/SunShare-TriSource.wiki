@@ -1,4 +1,4 @@
-# 🧬 System Architecture - Tri-Source Water Node
+# System Architecture - Tri-Source Water Node
 
 This page outlines the modular integration of the three primary subsystems:
 
@@ -10,7 +10,7 @@ Each module is solar-powered, and the system is designed to maximize thermal + m
 
 ---
 
-## 🌐 System Flow Diagram
+## System Flow Diagram
 
 ```mermaid
 flowchart TD
@@ -43,7 +43,7 @@ flowchart TD
 
     Compost --> Soil
     NonPotable --> Soil
-
+‘’’
 Integration Highlights
 	•	Energy Source:
 Solar PV for pumps + controls
