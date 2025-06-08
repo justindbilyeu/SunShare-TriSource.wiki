@@ -45,8 +45,8 @@ flowchart TD
     NonPotable --> Soil
 ‘’’
 
-
-🔄 Integration Highlights
+‘’’
+Integration Highlights
 	•	Energy Source:
 Solar PV for pumps + controls
 Solar thermal for desiccant regeneration and desalination
@@ -66,3 +66,4 @@ PVT panels → feedwater preheat (SPMD)
 	•	🧫 Microbial integration over chemical treatment
 	•	🌞 Passive-first: gravity-fed, thermosiphon where possible
 	•	📦 Modular: nodes scale from 60–600 L/day
+‘’’
