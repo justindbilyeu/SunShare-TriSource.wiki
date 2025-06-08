@@ -43,6 +43,8 @@ flowchart TD
 
     Compost --> Soil
     NonPotable --> Soil
+‘’’
+
 
 🔄 Integration Highlights
 	•	Energy Source:
