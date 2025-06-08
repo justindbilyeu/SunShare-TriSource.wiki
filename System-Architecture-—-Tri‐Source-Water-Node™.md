@@ -1,4 +1,4 @@
-# 🧬 System Architecture — Tri-Source Water Node™
+# 🧬 System Architecture - Tri-Source Water Node
 
 This page outlines the modular integration of the three primary subsystems:
 
@@ -43,9 +43,7 @@ flowchart TD
 
     Compost --> Soil
     NonPotable --> Soil
-‘’’
 
-‘’’
 Integration Highlights
 	•	Energy Source:
 Solar PV for pumps + controls
@@ -66,4 +64,7 @@ PVT panels → feedwater preheat (SPMD)
 	•	🧫 Microbial integration over chemical treatment
 	•	🌞 Passive-first: gravity-fed, thermosiphon where possible
 	•	📦 Modular: nodes scale from 60–600 L/day
-‘’’
+
+⸻
+
+[← Back to Overview](https://github.com/justindbilyeu/SunShare-TriSource/wiki)
