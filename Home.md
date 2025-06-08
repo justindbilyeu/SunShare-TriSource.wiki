@@ -1,4 +1,4 @@
-# 🌍 Tri-Source Water Node™
+# 🌍 SunShare Tri-Source Water Node™
 
 ### A Modular, Solar-Powered System for Atmospheric Water Harvesting, Microbial Fertility Cycling, and Desalination
 
