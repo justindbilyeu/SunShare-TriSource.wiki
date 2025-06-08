@@ -43,3 +43,32 @@ flowchart TD
 
     Compost --> Soil
     NonPotable --> Soil
+
+———-
+---
+
+## 🔄 Integration Highlights
+
+- **Energy Source**:  
+  Solar PV for pumps and controls  
+  Solar thermal for desiccant regeneration and desalination
+
+- **Water Loop**:  
+  AWH → MSSC → Desalination → Storage  
+  Greywater → MSSC → SPMD or non-potable reuse
+
+- **Nutrient Loop**:  
+  MSSC sludge → biofertilizer → soil → runoff returns to MSSC
+
+- **Thermal Loop**:  
+  Brine heat → AWH sorbent regeneration  
+  PVT panels → feedwater preheat (SPMD)
+
+---
+
+## 🧠 Design Principles
+
+- 🌀 Closed-loop fluid cycling  
+- 🧫 Microbial integration over chemical treatment  
+- 🌞 Passive-first: gravity-fed, thermosiphon where possible  
+- 📦 Modular: nodes scale from 60–600 L/day
