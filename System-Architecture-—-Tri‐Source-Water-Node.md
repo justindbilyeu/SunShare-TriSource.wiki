@@ -1,13 +1,14 @@
+Here is the updated System Architecture page in clean, commit-ready Markdown for the Tri-Source Water Node™ GitHub Wiki:
 
-# 🧬 System Architecture - Tri-Source Water Node
+# 🧬 System Architecture — Tri-Source Water Node™
 
-This page outlines the modular integration of the three primary subsystems:
+This page outlines the modular integration of the three primary subsystems that make up the Tri-Source Water Node™:
 
-- HydroLens (Atmospheric Water Generator)
-- MSSC Node (Microbial Fertility Reactor)
-- Solar Desalination Unit (SPMD or Hybrid RO)
+- **HydroLens™** – Atmospheric Water Generator (AWH)
+- **MSSC Node™** – Microbial Fertility Reactor
+- **SPMD Unit** – Solar-Powered Membrane Distillation (or Hybrid Reverse Osmosis)
 
-Each module is solar-powered, and the system is designed to maximize thermal + microbial synergies.
+Each module is solar-powered. The system is optimized for **thermal reuse, microbial cycling**, and **closed-loop resource recovery**.
 
 ---
 
@@ -20,9 +21,9 @@ flowchart TD
     Saline[Brackish / Seawater]
     Greywater[Greywater / Runoff]
 
-    AWH[HydroLens AWH]
-    MSSC[MSSC Node]
-    SPMD[Solar Desalination]
+    AWH[HydroLens™ AWH]
+    MSSC[MSSC Node™]
+    SPMD[Solar Desalination Unit]
 
     Potable[Potable Water Storage]
     NonPotable[Non-Potable Storage]
@@ -47,34 +48,38 @@ flowchart TD
 
 
 
+⸻
 
+🔄 Integration Highlights
+	•	Energy Loop
+	•	Solar PV powers pumps, sensors, and control units
+	•	Solar thermal regenerates AWH sorbents and heats desalination input
+	•	Shared battery bank enables 24h uptime with ~6.8 kWh/day use
+	•	Water Loop
+	•	Air → HydroLens → Potable Condensate
+	•	Greywater → MSSC → Irrigation / SPMD Input
+	•	Brackish water → SPMD → Potable + Brine
+	•	Nutrient Loop
+	•	MSSC bio-reactor output (sludge) → Compost → Soil fertility
+	•	Soil → Improved moisture retention → Runoff returns to MSSC
+	•	Thermal Loop
+	•	Waste heat from brine (SPMD) → Regenerates AWH sorbents
+	•	Preheated greywater/feedwater reduces distillation energy input
 
+⸻
 
+🧠 Design Principles
+	•	🌀 Closed-Loop Fluid Cycling
+All water and nutrient flows are designed to cycle through multiple uses.
+	•	🧫 Biological Intelligence
+Microbial consortia handle desalination pre-treatment and fertility upcycling.
+	•	🌞 Passive-First Infrastructure
+Gravity-fed plumbing, thermosiphon heating, and passive evaporation loops reduce mechanical complexity.
+	•	📦 Modular Deployment
+Nodes are scalable from 60 to 600 L/day, depending on solar input and storage.
 
----
+⸻
 
-## 🔄 Integration Highlights
-
-- **Energy Source**:  
-  Solar PV for pumps and controls  
-  Solar thermal for desiccant regeneration and desalination
-
-- **Water Loop**:  
-  AWH → MSSC → Desalination → Storage  
-  Greywater → MSSC → SPMD or non-potable reuse
-
-- **Nutrient Loop**:  
-  MSSC sludge → biofertilizer → soil → runoff returns to MSSC
-
-- **Thermal Loop**:  
-  Brine heat → AWH sorbent regeneration  
-  PVT panels → feedwater preheat (SPMD)
-
----
-
-## 🧠 Design Principles
-
-- 🌀 Closed-loop fluid cycling  
-- 🧫 Microbial integration over chemical treatment  
-- 🌞 Passive-first: gravity-fed, thermosiphon where possible  
-- 📦 Modular: nodes scale from 60–600 L/day
+This page is part of the [SunShare Tri-Source Water Node™](https://github.com/justindbilyeu/SunShare-TriSource) documentation set.
+For detailed system specs, see the full [Tri-Source Paper](https://github.com/justindbilyeu/SunShare-TriSource/blob/main/docs/TriSource-Water-Node-Paper.md).
+‘’’
