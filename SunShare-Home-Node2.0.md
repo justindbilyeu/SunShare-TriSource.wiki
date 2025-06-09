@@ -12,7 +12,7 @@
 
 ---
 
-## 🧩 Core Subsystems
+## Core Subsystems
 
 | Subsystem           | Function                                  | Residential Use                     |
 |---------------------|-------------------------------------------|-------------------------------------|
