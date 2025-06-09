@@ -36,6 +36,14 @@
 
 ---
 
+**🏆 What Makes HomeNode™ Different**
+- Integrates microbial fertility cycles with solar water tech in a single cabinet
+- Treats nitrate and greywater biologically—no chlorine or ozone
+- Uses solar brine heat for water softener regeneration (closed salt loop)
+- Modular for suburban home installation (garage or yard)
+- AI-enhanced load control for dynamic resilience
+
+—-
 ## 🔁 Closed-Loop Home Utility Flow
 
 ```mermaid
@@ -55,7 +63,7 @@ flowchart TD
     Solar --> HeatLoop[Optional Brine Thermal Loop]
 
     MSSC --> Cooling[Passive Air Cooling Loop]
-    HeatLoop --> Cooling
+    HeatLoop --> Cooling’’’
 
 ---
 
