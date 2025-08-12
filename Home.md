@@ -1,111 +1,102 @@
-# 🌍 SunShare Tri-Source Water Node™
+# 💧 Tri-Source Water Node™ — v1.3
 
-### A Modular, Solar-Powered System for Atmospheric Water Harvesting, Microbial Fertility Cycling, and Desalination
-
----
-
-## 📜 Overview
-
-The **Tri-Source Water Node™** is a modular, closed-loop water regeneration system designed for deployment in arid, coastal, and off-grid environments. It integrates three regenerative technologies:
-
-- **HydroLens™** – Atmospheric water harvesting (AWH) using solar-regenerated desiccant sorbents  
-- **MSSC Node™** – Microbial water treatment and fertility cycling, including greywater biofiltration and microbial desalination cells (MDCs)  
-- **SPMD Desalination** – Solar-powered membrane distillation or hybrid reverse osmosis for brackish or saline water treatment  
-
-Together, these modules form a self-contained infrastructure engine that turns **air, waste, and salt** into **potable water, fertile compost, and ecological resilience**—powered entirely by solar energy.
+> A decentralized, solar-integrated water regeneration system that produces potable, non-potable, and agricultural water in arid or infrastructure-limited environments. Combines **HydroLens™ Atmospheric Water Generation (AWG)**, **MSSC Node™ Microbial Enrichment**, and **Solar-Powered Membrane Desalination (SPMD)** into a closed-loop architecture engineered for resilience, efficiency, and scalability.
 
 ---
 
-## 🔁 System Integration
-
-The Tri-Source Node operates as an **integrated thermofluidic loop**, where energy, water, and nutrients cycle continuously between human use and ecosystem restoration:
-
-1. **Air → Potable Water**  
-   - HydroLens captures atmospheric moisture using hygroscopic sorbents (e.g., LiCl-infused silica gel).  
-   - Solar thermal energy regenerates the sorbents and drives condensation.
-
-2. **Greywater → Compost & Irrigation**  
-   - The MSSC Node processes greywater through biofilters and electroactive microbes.  
-   - Effluent supports agriculture or preconditions brine inputs for desalination.
-
-3. **Saltwater → Freshwater**  
-   - Solar membrane distillation (SPMD) or low-pressure RO transforms saline inputs into drinking water.  
-   - Brine is repurposed for heat reuse, halophyte irrigation, or recycled into the MSSC system.
-
-Each subsystem feeds the next—closing loops across fluid, thermal, and nutrient flows.
+## **Context & Objective**
+Deliver a globally scalable, modular water solution that functions off-grid, integrates renewable energy, and addresses multiple water needs simultaneously. The Tri-Source Water Node™ is designed for deployment in farms, schools, disaster relief zones, and forward operating bases. This v1.3 update incorporates psychrometric AWG modeling, brine crystallization sequencing, corrected energy budgets, and investor-oriented ROI models.
 
 ---
 
-## 💡 Why It Matters
-
-- ☀️ **Energy Autonomous** – Fully solar-powered (PV + thermal), off-grid capable  
-- 💧 **Triple Water Sourcing** – Harvests from atmosphere, waste streams, and saltwater  
-- 🔄 **Circular Design** – Zero-liquid discharge, compost generation, and soil regeneration  
-- 🌱 **Ecosystem Supportive** – Enhances local agriculture and reduces water insecurity  
-- ⚙️ **Modular & Scalable** – Deployed in clinics, schools, farms, or village hubs  
-- 📡 **Smart-Node Compatible** – Supports remote diagnostics and AI-based optimization  
+## **Assumptions**
+- Deployment sites have ≥4.5 sun-hours/day annual average.
+- Local humidity–temperature profiles allow AWG yields ≥3.5 L/kWh.
+- Microbial consortia sourced from commercial inoculants (no on-site compost required).
+- Brine management is critical for extending membrane life beyond 5 years.
+- Intended audience includes technical experts, policy makers, and capital providers.
 
 ---
 
-## 📈 Key Performance Metrics
+## **System Architecture**
 
-| Metric                      | Target Value                    |
-|----------------------------|----------------------------------|
-| Daily Water Output         | 60–65 L/day                     |
-| Total Energy Use           | <7 kWh/day                      |
-| Energy-to-Water Ratio      | 0.5–2.0 kWh/m³                  |
-| Solar Input Required       | 5–6.5 kW (PV/T array)           |
-| Battery Storage (Optional) | ~15 kWh (LiFePO₄ preferred)     |
-| System Lifetime            | 10–20 years (modular service)   |
+### **1. HydroLens™ AWG Module**
+- Psychrometric yield optimization equation:  
+  \( Y = f(T_{db}, RH, V, E_{recirc}) \)  
+  - Optimal: 4.2–5.8 L/kWh in hot-humid climates.  
+  - ~3.5 L/kWh in arid climates with pre-cooling and airflow optimization.
+- Waste heat recovery loop pre-heats SPMD feedwater.
+- Sacrificial brine loop reduces condenser surface scaling.
 
----
+### **2. MSSC Node™ Microbial Enrichment**
+- Boosts soil water-use efficiency by 20–35% (supported by literature).
+- Features:
+  - Aerated sump with fine-pore diffusers.
+  - High-surface-area biofilm media (MBBR + fixed mats).
+  - Controlled carbon:nitrogen feed.
+- UV-C sterilization and micro-screen filtration before soil recharge to ensure safety.
 
-## 🔬 Subsystem Overview
-
-### 🔹 HydroLens™ (Atmospheric Water Harvesting)
-- Sorbent-based water capture with solar-thermal regeneration  
-- Effective in RH ≥30%, field-tunable via airflow modulation  
-- Waste heat from desalination or PVT modules boosts efficiency
-
-### 🔹 MSSC Node™ (Microbial Water and Fertility System)
-- Greywater treatment through anaerobic + aerobic biofiltration  
-- MDCs provide passive desalination + voltage recovery  
-- Biofertilizer and compost outputs support closed-loop agriculture
-
-### 🔹 SPMD Desalination (Solar-Powered Membrane Distillation)
-- Modular MD unit using low-grade heat from solar thermal or AWG  
-- Optional low-pressure RO for higher throughput  
-- Brine reuse in halophyte beds or returned to thermal loops
+### **3. SPMD Desalination**
+- Hybrid Membrane Distillation / RO with solar-thermal assist.
+- Brine crystallization order (Wolfram simulation):  
+  \( CaSO_4 \rightarrow MgCO_3 \rightarrow NaCl \rightarrow MgCl_2 \)
+- Sacrificial crystallization tank for staged precipitation.
+- Reuse selected salts in AWG regeneration loop to improve efficiency.
 
 ---
 
-## 🧠 Engineering Principles
+## **Integrated Flow**
+Atmosphere → HydroLens AWG → Potable Storage
+↘ Waste Heat → SPMD → Brine Tank → Salt Reuse
+AWG Non-potable → MSSC Node → Irrigation / Soil Recharge
 
-- 🔁 **Thermal Cascading** – Reuse of waste heat across subsystems  
-- 🔋 **Microbial Energy Harvesting** – Power from MDC biocurrent generation  
-- 📦 **Passive-First Design** – Gravity-fed flows and natural convection  
-- 🧫 **Microbial over Chemical** – Preference for living filters over chlorine or flocculants  
-- 🧱 **Open Architecture** – Designed for rapid deployment and local assembly
-
----
-
-## 🧭 Roadmap & Research Threads
-
-1. 📐 [System Architecture Overview](https://github.com/justindbilyeu/SunShare-TriSource/wiki/System-Architecture)
-2. 📊 Energy & Mass Flow Modeling (v1.2 ongoing)
-3. 🧪 Pilot Deployment Scenarios (target: Texas, Senegal, Philippines)
-4. 📚 Peer-Reviewed Bibliography ([View](https://github.com/justindbilyeu/SunShare-TriSource/blob/main/docs/bibliography.md))
-5. 📄 [Main Paper Draft](https://github.com/justindbilyeu/SunShare-TriSource/blob/main/docs/TriSource-Water-Node-Paper.md) (v1.2 submitted for review)
-6. ⚙️ Community Hardware Release (BoM, CAD, and firmware)
+- **Energy cascade**: PV → compressors, aeration, pumps (optimized load scheduling).
+- **Thermal cascade**: AWG condenser → MD pre-heat → shaded dissipation.
 
 ---
 
-> Tri-Source Water Node™ is a project of the **SunShare Connect™ Initiative**,  
-> dedicated to planetary-scale regenerative infrastructure and local water sovereignty.
+## **Deployment Models**
 
-🧠 For related platforms, visit the [SunShare Wiki](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki)
+| Model                  | Output (m³/day) | Capex         | LCOW ($/m³) | Payback (yrs) |
+|------------------------|-----------------|--------------|-------------|---------------|
+| Farm Node              | 20–40           | $60–85k      | 1.20–1.50   | 4–7           |
+| Community Node         | 80–100          | $150–220k    | 0.95–1.25   | 4–7           |
+| FOB / Disaster Relief  | 30–50           | TBD (<$100k) | TBD         | TBD           |
 
 ---
 
-**Authors**: Justin Bilyeu & Sage  
-**Last Updated**: June 2025 – Version 1.2  
+## **Risks & Unknowns**
+- **Overestimated AWG yields** — Mitigate via site-specific psychrometric modeling before deployment.
+- **Scaling in AWG/SPMD loops** — Address with sacrificial crystallization and inline scaling sensors.
+- **Membrane supply chain risks** — Use locally sourced, non-proprietary membranes where feasible.
+- **Microbial performance variance** — Optimize C:N feed ratio and confirm viability via lab tests in first 30 days.
+
+---
+
+## **Actions (Next 7–14 Days)**
+1. Integrate diagram set:
+   - Sankey diagram for energy and water flow.
+   - Brine crystallization process diagram.
+   - AWG–MSSC–SPMD system schematic.
+2. Create annotated bibliography wiki page for all technical claims.
+3. Publish investor-ready ROI and LCOW tables with updated assumptions.
+4. Add dedicated **MSSC Prototype** subpage (full-scale + garage-scale builds).
+
+---
+
+## **Model Prompts (GGCDs)**
+- **Gemini** — “Propose investor-facing diagram improvements for Tri-Source v1.3 showing resilience and technical integration.”
+- **DeepSeek** — “Simulate AWG yields for four climate classes using corrected psychrometrics and feed results into ROI models.”
+- **Claude** — “Write SOP for garage-scale MSSC Node assembly, commissioning, and pathogen control.”
+- **Grok** — “Model microbial population dynamics in MSSC loop under proposed C:N feed and aeration schedule.”
+
+---
+
+## **Citations / Calcs**
+- Psychrometric AWG yield modeling equations.
+- Wolfram brine crystallization simulation outputs.
+- ROI/LCOW calculation:  
+  \( \text{Payback} = \frac{\text{Capex}}{(\text{Water price} - \text{LCOW}) \times \text{Annual m³}} \)
+- Peer-reviewed data on microbial consortia effects on water-use efficiency.
+
+---
