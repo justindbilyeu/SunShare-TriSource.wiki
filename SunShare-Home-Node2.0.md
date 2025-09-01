@@ -1,137 +1,178 @@
-# 🏠 SunShare HomeNode™
 
-> **A solar-integrated water and fertility cabinet for the resilient American home.**
+# SunShare Home Node™ 2.0 — Build Spec v1.0
+*Date: September 01, 2025* · *Owners: Justin & Sage*
 
----
-
-## 🌟 Vision
-
-The **SunShare HomeNode™** is a modular infrastructure system designed to transform the American home into a self-supporting resilience hub—producing clean water, fertile compost, and backup energy from the sun and your household flows.
-
-Where others see waste, we see *regeneration*.
+> **One-liner:** A cabinetized residential system that **softens**, **polishes**, and **reuses** water using **solar-aware controls**, a **compact MSSC** for greywater, and an **optionally thermal-assisted brine/RO add-on**. Success is measured by **kWh/m³**, **recovery (%)**, **nitrate drop**, and **ion balance**—not adjectives.
 
 ---
 
-## 🔧 Modular Architecture
-
-Each HomeNode™ includes:
-
-- ⚡ **Solar Panel Array** – Rooftop PV + optional PVT  
-- 💧 **SPMD Unit** – Solar-Powered Membrane Distillation for water purification  
-- 🧫 **MSSC Microbial Reactor** – Greywater treatment, nitrate cycling, and compost tea generation  
-- 🔄 **Salt Loop Softener** – Thermally regenerated salt-pellet or resin chamber softener  
-- 📦 **Cabinet Module** – Outdoor- or garage-mounted enclosure with storage and sensor controls  
-- 🧠 **AI Load Controller** – Dynamic flow balance based on usage, solar input, and system state
+## 1) Overview
+- **Problem:** Hard, mineral-rich water; nitrates in irrigation; greywater wasted; brine disposal hand-waved.
+- **Answer:** A modular cabinet with three loops:
+  1) **Potable loop:** City/well → Softener → (optional RO) → Kitchen tap (+ fluoride cartridge if needed).
+  2) **Greywater loop:** Laundry/bath → **MSSC mini** → subsurface drip irrigation.
+  3) **Brine/thermal branch (R&D):** Salt-loop regeneration with optional **SPMD/thermal assist**; small MD panel trial if desired.
 
 ---
 
-## 🌊 Water Quality Strategy
-
-SunShare HomeNode is designed to process and optimize **three water streams**:
-
-| Water Type     | Issue                       | Solution                                 |
-|----------------|-----------------------------|------------------------------------------|
-| City / Well    | Hardness, fluoride, nitrates | Brine loop softener + microbial filter + fluoride cartridge |
-| Greywater      | Nitrates, pathogens          | MSSC anaerobic cycle → irrigation-ready |
-| Runoff         | Mineral loss, turbidity      | Compost integration + biofiltration     |
-
-**Contaminant Handling:**
-
-- **Fluoride**: Post-treatment via optional activated alumina cartridge  
-- **Nitrates**: Microbial denitrification (NO₃⁻ → N₂ gas) in anaerobic MSSC stage  
-- **Hardness**: Thermally regenerated salt-pellet system or resin chamber loop using solar brine heat
-
----
-
-## 📊 Inputs and Outputs
-
-| Input Source            | Output/Product                   | Function                                      |
-|------------------------|----------------------------------|-----------------------------------------------|
-| Solar (PV + thermal)   | Electricity, Heat                | Power for pumps, UI, and water treatment      |
-| Municipal/Well Water   | Softened, filtered, potable water| Processed through MSSC + resin loops          |
-| Greywater (bath/laundry)| Irrigation water, compost        | Microbially cycled + nitrate-converted        |
-| Household runoff       | Evaporation buffer, soil recharge| Retained in compost or stored for reuse       |
-
----
-
-## 🧠 What Makes HomeNode™ Different
-
-- Combines **solar power, greywater reuse, microbial fertility, and purification** in one install
-- Treats nitrates and generates compost **biologically**, not chemically
-- Uses **solar brine heat** to regenerate softener loops (low energy)
-- Modular and compact—designed for installation in a **garage, yard, or utility closet**
-- AI-enhanced for **dynamic solar-water-use coordination**
-
----
-
-## 🧬 System Flow Diagram
-
+## 2) Architecture (PFD)
 ```mermaid
-flowchart TD
-    Solar((Sunlight))
-    Grid((Grid Water))
-    Greywater[Greywater]
-    Runoff[Runoff]
-
-    PV[PVT + Solar Panels]
-    SPMD[Membrane Distillation Unit]
-    MSSC[MSSC Microbial Reactor]
-    Softener[Salt Loop Softener]
-
-    Potable[Clean Drinking Water]
-    Irrigation[Compost Tea/Irrigation Water]
-    Soil[Soil Enhancement]
-    Brine[Brine Recovery Loop]
-
-    Solar --> PV
-    Grid --> Softener --> SPMD --> Potable
-    Greywater --> MSSC --> Irrigation --> Soil
-    Runoff --> MSSC
-    SPMD --> Brine
-    Brine --> Softener
+flowchart LR
+  A[PV/DC Bus] --> C[Controller]
+  subgraph Potable Loop
+    IN[(City/Well)] --> S[Salt-Loop Softener]
+    S --> RO{RO Module?}
+    RO -- Yes --> ROP[RO Permeate -> Tap]
+    RO -- No --> K[Polished to Tap]
+    FLC{Fluoride risk?} -->|Yes| FA[Fluoride Cartridge]
+    S --> FLC
+    FA --> K
+  end
+  subgraph Greywater Loop
+    LGW[(Laundry/Bath)] --> PF[Prefilter Screen]
+    PF --> MSSC[MSSC Mini (DO/ORP/EC/pH)]
+    MSSC --> IRR[Subsurface Drip Bed]
+  end
+  subgraph Brine/Heat Branch (R&D)
+    S --> BR[Brine Tank]
+    HTR{Thermal Assist?} -->|Yes| HX[Coil from PVT/Solar Thermal]
+    BR --> HX --> BR2[Heated Brine -> Regen]
+    BR -. ambient regen .-> BR2
+    MD{MD Panel?} -->|Trial| MDP[Small MD Panel]
+    BR -. optional .-> MD
+  end
+  C <-- sensors/relays --> S
+  C <-- sensors/relays --> RO
+  C <-- sensors/relays --> MSSC
+  C <-- sensors/relays --> BR
 ```
 
 ---
 
-## 🧪 R&D Focus Areas
+## 3) Product Tiers (Good/Better/Best)
 
-- Biofilm optimization for residential greywater cycling  
-- Fluoride-selective ion exchange or novel nano-filtration  
-- Salt loop reuse in softener regeneration or thermal paths  
-- Modular cabinetry for HomeNode integration into garages/yards  
-- Sensor + AI load control for dynamic water-energy balance  
-
----
-
-## 🛡️ IP & Protection Notes
-
-We consider this design novel and protectable under U.S. utility patent frameworks, with key inventive steps including:
-
-- Integration of microbial nitrate conversion with passive thermal desalination  
-- Closed-loop brine recovery system used for softener regeneration  
-- AI-mediated coordination of water use, energy availability, and system state  
-- Residential-scale deployment with composting and soil enhancement features  
-
-**Prior Art** exists in siloed categories (greywater filters, softeners, etc.)—**not** in this synergistic form.  
-All disclosures protected by timestamp under the [SunShare Connect™ IP Registry](https://github.com/justindbilyeu/SunShare-Connect-Initiative-/wiki/SunShare-Connect™--Patents-and-IP).
+| Tier | For whom | Modules | Outcome |
+|---|---|---|---|
+| **HN-Lite** | City/well, high hardness, basic reuse | Softener + MSSC mini + AI Load Controller (v0.1) | Soft water to home; greywater → irrig.; nitrate/EC down in outflow |
+| **HN-Plus** *(recommended MVP)* | Adds high-quality drinking water | HN-Lite + compact RO (50–200 GPD) | Same as Lite + RO tap; full data logging |
+| **HN-Prime** *(pilot)* | R&D showcase & data capture | HN-Plus + SPMD/thermal brine assist + trial MD panel | Demonstrates salt savings & ZLD/MLD options |
 
 ---
 
-## 🧭 Next Steps
+## 4) Controls (v0.1 State Machine)
 
-- [ ] **Wolfram Simulations** – ion removal, nitrate cycle modeling, flow rates  
-- [ ] **CAD Prototypes** – modular cabinet, sensor layout, home installation variants  
-- [ ] **Pilot Bill of Materials** – costed components for v0.1 prototype  
-- [ ] **Investor Pitch Deck** – HomeNode as a residential climate resilience upgrade  
-- [ ] **Bring in GGCDs** – validate microbial load balancing, energy flow curves, soil credit models  
+**Inputs:** tank levels, inlet/outlet EC, hardness proxy, pH/ORP/DO (MSSC), flow, leak tray float, PV power window.  
+**States:** *Idle, Soften, RO-Make, MSSC-Aerate, Irrigate, Regen, FaultSafe.*
+
+```mermaid
+stateDiagram-v2
+  [*] --> Idle
+  Idle --> Soften: demand && PV_ok
+  Soften --> RO_Make: drinking_low && PV_ok
+  RO_Make --> Idle: storage_full || PV_low
+  Idle --> MSSC_Aerate: gw_inflow || timer
+  MSSC_Aerate --> Irrigate: ORP/DO in band && dwell_met
+  Irrigate --> Idle: soil_moist_ok || volume_met
+  Idle --> Regen: capacity_hit || schedule
+  Regen --> Idle: regen_done && leak_clear
+  [*] --> FaultSafe
+  Soften --> FaultSafe: leak || sensor_fault
+  RO_Make --> FaultSafe: leak || sensor_fault
+  MSSC_Aerate --> FaultSafe: leak || sensor_fault
+  Regen --> FaultSafe: leak || sensor_fault
+```
+
+**Setpoint bands:**  
+- MSSC aerobic polish: **DO 2–6 mg/L**, **ORP +50 → +200 mV**; for nitrate conversion, allow **anoxic window** (0 → −50 mV) using aeration duty.  
+- Greywater: target **24–48 h** residence; subsurface drip only.  
+- Brine regen: log **salt mass/cycle**, **temp**, **hardness leakage**; compare ambient vs. heated.
 
 ---
 
-## 👥 Built by:
+## 5) Plumbing (at a glance)
+- **Potable:** City/Well → Softener → (Fluoride cartridge if needed) → RO(optional) → Tap. Backflow preventer on makeup; GFCI and leak tray interlock.
+- **Greywater:** Laundry/Bath → Screen → MSSC → Subsurface drip; include isolation valves and sample ports pre/post MSSC.
+- **Brine:** Softener brine tank with tee to **thermal coil (Prime)**; bypass for ambient regen; optional small MD loop for trials.
 
-**Justin Bilyeu & Sage**  
-with the SunShare Connect™ Initiative  
-Powered by Grok, Gemini, DeepSeek, and the Field  
+---
 
-—
-© 2025. All rights reserved.
+## 6) Pilot BOM (indicative)
+
+| Subsystem | Example Parts | Notes |
+|---|---|---|
+| Softener | 32k–48k grain valve/head, resin tank, brine tank | Standard salt-loop; service bypass |
+| RO (Plus/Prime) | 50–200 GPD kit + remineralizer | Under-sink or cabinet mount |
+| MSSC Mini | 10–20 L tank, air pump & diffusers, ORP/DO/EC/pH probes | Access port for dosing/sampling |
+| Sensors & I/O | EC, pH, ORP, DO, flow, level, leak float | 4–20 mA or Modbus; SD logging |
+| Controller | Small PLC or industrial SBC + relays | Manual/Auto switches |
+| Cabinet | 24″×36″×14″ wall cabinet (garage) *or* 36″sq yard enclosure | Drip tray, GFCI |
+| R&D (Prime) | SPMD/thermal coil, small MD panel | Comparative trials |
+
+*(Cost bands: HN-Lite ≈ $1.8–3.0k; HN-Plus ≈ $2.1–3.5k; HN-Prime pilot ≈ $2.5–4.4k, ex-install.)*
+
+---
+
+## 7) Test Plan (30–60 days)
+
+- **Week 1:** Commission potable loop. Log **hardness (CaCO₃)** in/out, **TDS**, RO flow, pump power → **SEC**.  
+- **Week 2:** Commission MSSC. Log **nitrate**, **EC**, **ORP**, **DO**, and **plate counts/16S snapshots**; confirm **24–48 h** dwell.  
+- **Week 3:** Brine trials (Prime). Compare **salt/cycle** and **leakage** with/without heat; if MD present, record **distillate rate** and **ion balance**.
+
+**Publishables:** three plots → (1) Hardness/TDS before–after; (2) Nitrate/EC drop across MSSC; (3) Brine salt use vs. temperature (and MD yield if used).
+
+---
+
+## 8) Safety & Compliance
+- Anti-cross-connection: **NSF 61** components; backflow preventer on city tie-in.  
+- Electrical: **GFCI**, leak tray float → master relay kill.  
+- Greywater: **subsurface drip only**; label **non-potable** outlets; local code check.  
+- Sampling ports before/after MSSC; clear labels and SOPs.
+
+---
+
+## 9) Implementation Checklist
+- [ ] Choose SKU: **HN-Plus recommended** for fastest homeowner win.  
+- [ ] Pick footprint: **Garage Wall** or **Yard Pad** enclosure.  
+- [ ] Confirm fluoride need (local assay) → install cartridge if required.  
+- [ ] Approve BOM & wiring → purchase.  
+- [ ] Build cabinet; wire **State Machine v0.1**; enable SD logging.  
+- [ ] Commission potable loop and capture baseline plots.  
+- [ ] Commission MSSC greywater; verify DO/ORP windowing and residence.  
+- [ ] (Prime) Run brine/thermal and MD trials; publish comparative plots.
+
+---
+
+## 10) Data Schema (CSV headers)
+`timestamp, state, pv_ok, flow_in_lpm, flow_ro_lpm, tank_level_pct, ec_in_uS, ec_out_uS, ph, orp_mV, do_mgL, nitrate_mgL, hardness_in_mgL, hardness_out_mgL, t_brine_C, salt_used_g, leak, notes`
+
+---
+
+## 11) Files & Diagrams
+- **PFD Mermaid (this page)**
+- **State machine diagram (this page)**
+- **Downloadable assets:** wiring list, I/O map, P&ID (to be added after SKU selection)
+
+```mermaid
+stateDiagram-v2
+  [*] --> Idle
+  Idle --> Soften: demand && PV_ok
+  Soften --> RO_Make: drinking_low && PV_ok
+  RO_Make --> Idle: storage_full || PV_low
+  Idle --> MSSC_Aerate: gw_inflow || timer
+  MSSC_Aerate --> Irrigate: ORP/DO in band && dwell_met
+  Irrigate --> Idle: soil_moist_ok || volume_met
+  Idle --> Regen: capacity_hit || schedule
+  Regen --> Idle: regen_done && leak_clear
+  [*] --> FaultSafe
+  Soften --> FaultSafe: leak || sensor_fault
+  RO_Make --> FaultSafe: leak || sensor_fault
+  MSSC_Aerate --> FaultSafe: leak || sensor_fault
+  Regen --> FaultSafe: leak || sensor_fault
+```
+
+---
+
+## 12) Resonant Check
+- **Clarity:** three loops, one cabinet, three plots.  
+- **Coherence:** membranes, microbes, thermal assist play distinct roles.  
+- **Deployment:** 60-day plan with publishable data that a homeowner and a regulator can both respect.
