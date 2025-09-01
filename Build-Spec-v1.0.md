@@ -1,6 +1,3 @@
-**Page title:** `Home Node 2.0/Build Spec v1.0`  
-**Paste:**
-
 ```markdown
 [[SunShare Home Node™ 2.0]] • [[Home Node 2.0/Controls & I-O]] • [[Home Node 2.0/BOM & Vendors]] • [[Home Node 2.0/Test Plan & Data]] • [[Home Node 2.0/Safety & Compliance]]
 
