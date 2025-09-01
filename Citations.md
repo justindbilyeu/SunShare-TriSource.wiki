@@ -1,7 +1,3 @@
-Absolutely—here’s a ready-to-paste, structured bibliography for your wiki page at Citations. It’s organized by topic, annotated in one line each, and uses durable, primary sources.
-
-⸻
-
 SunShare Citations (Updated: September 1, 2025)
 
 Curated references for Home Node™ 2.0: desal fundamentals, RO/ED/MD, AWG/psychrometrics, natural treatment & brine management, health standards, and field facilities.
