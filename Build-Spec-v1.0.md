@@ -1,7 +1,3 @@
----
-
-# 1) Subpage: Build Spec v1.0
-
 **Page title:** `Home Node 2.0/Build Spec v1.0`  
 **Paste:**
 
