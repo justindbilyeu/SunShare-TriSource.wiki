@@ -1,3 +1,67 @@
+Absolutely—here’s a ready-to-paste, structured bibliography for your wiki page at Citations. It’s organized by topic, annotated in one line each, and uses durable, primary sources.
+
+⸻
+
+SunShare Citations (Updated: September 1, 2025)
+
+Curated references for Home Node™ 2.0: desal fundamentals, RO/ED/MD, AWG/psychrometrics, natural treatment & brine management, health standards, and field facilities.
+
+1) Desal fundamentals & transport physics
+	•	Elimelech, M., & Phillip, W.A. (2011). The future of seawater desalination: energy, technology, and the environment. Science. A canonical overview of energy limits, pretreatment, materials, and environmental context. https://doi.org/10.1126/science.1200488.  ￼
+	•	Wang, L. et al. (2023). Water transport in reverse osmosis membranes is governed by pore flow, not solution-diffusion. Science Advances. Establishes the solution-friction (pressure-driven) mechanism with MD + experiments.  ￼
+	•	Wang, L. et al. (2021). Salt and Water Transport in Reverse Osmosis Membranes: Beyond the Solution-Diffusion Model. Environmental Science & Technology. Develops the solution-friction model framework.  ￼
+
+2) Brackish RO: SEC, design handbooks, and benchmarks
+	•	USBR (2003). Desalting Handbook for Planners (3rd ed.). Planning-level process, cost, and design guidance for RO/ED/thermal. (Free PDF).  ￼
+	•	Ahdab, Y.D., Lienhard, J.H. (2020). Desalination of brackish groundwater (chapter). Includes SEC tables for brackish RO vs EDR. (Open chapter pdf).  ￼
+	•	Park, K. et al. (2020). Design, modelling and optimisation of batch RO. Desalination. Puts brackish RO SEC ~0.5–1.5 kWh/m³ in context and shows batch-RO potential.  ￼
+
+3) Electrodialysis (ED/EDR)
+	•	Strathmann, H. (2010). Electrodialysis: a mature technology with new applications. Desalination 264:268–288. Definitive ED/EDR review (free PDF).  ￼
+	•	Patel, S.K. et al. (2021). Energy Consumption of Brackish Water Desalination. ACS EST Engineering. Head-to-head SEC comparisons (ED vs RO) for brackish feeds.  ￼
+
+4) Membrane distillation (MD) & low-grade thermal
+	•	Alkhudhiri, A., Darwish, N., Hilal, N. (2012). Membrane distillation: A comprehensive review. Desalination 287. Process modes, heat/mass transfer, and applications. (Open PDF).  ￼
+	•	Vane, L.M. (2017). Water recovery from brines and salt-saturated solutions. Reviews in Chemical Engineering. High-salinity process landscape & thermodynamic context. (Open).  ￼
+
+5) Atmospheric water harvesting (AWH) & psychrometrics
+	•	Rao, A.K. et al. (2022). Thermodynamic limits of atmospheric water harvesting. Energy & Environmental Science. Maps minimum work vs RH/temperature and tech niches.  ￼
+	•	Buck, A.L. (1981). New equations for computing vapor pressure and enhancement factor. J. Appl. Meteorology. Standard saturation vapor pressure correlations (psychrometrics). (Open PDF).  ￼
+	•	Jin, Y. et al. (2024). Boosting atmospheric water harvesting with solar-driven systems. Cell Reports Physical Science. Up-to-date view of materials and thermodynamic ceilings.  ￼
+
+6) Natural treatment & concentrate (brine) management
+	•	Scholes, R.C. et al. (2021). Enabling water reuse by treatment of RO concentrate. ACS ES&T Au. Reviews constructed wetlands for ROC with case studies. (Open).  ￼
+	•	Liang, Y. et al. (2017). Constructed wetlands for saline wastewater treatment. Journal of Hazardous Materials. State-of-the-art for salinity-tolerant CWs.  ￼
+	•	Mavukkandy, M.O. et al. (2019). Brine management in desalination: from waste to resource. Desalination. Broad tech survey (resource recovery/ZLD/MLD).  ￼
+	•	Chakraborti, R.K. et al. (2023). Constructed Wetlands Using Treated Membrane Concentrate. Land (MDPI). ROC-specific CW design considerations.  ￼
+
+7) Health, codes, and standards (potable & reuse)
+	•	WHO (2006–2013). Guidelines for the Safe Use of Wastewater, Excreta and Greywater (Volumes I–IV). Risk-based approach for greywater reuse. (Open).  ￼ ￼
+	•	US EPA (2012). Guidelines for Water Reuse (+ landing page). Reuse categories, treatment targets, and program design. (Open).  ￼
+	•	NSF/ANSI 61 (2024 overview). Drinking Water System Components—Health Effects. Material compliance for wetted parts.  ￼
+	•	US EPA (2022). Cross-Connection Control & Backflow Prevention (fact sheet). Program elements & best practices.  ￼
+	•	US EPA (current). National Primary Drinking Water Regulations (MCLs). Nitrate (as N) = 10 mg/L; Nitrite (as N) = 1 mg/L.  ￼
+	•	WHO (2011). Fluoride in Drinking-water (background document). WHO guideline value = 1.5 mg/L.  ￼
+
+8) Programs & facilities (pilots, testing, road-mapping)
+	•	BGNDRF (Bureau of Reclamation). Brackish Groundwater National Desalination Research Facility (Alamogordo, NM). Pilot bays, water analysis, outreach, and concentrate management expertise.  ￼
+	•	NAWI (DOE). National Alliance for Water Innovation—U.S. desalination & water-reuse Energy Innovation Hub (program site & About).  ￼
+	•	DOE EERE (2024). $75M renewal for NAWI (Phase II)—pilots and tech baselining for low-energy desal.  ￼
+
+9) Project documents (SunShare)
+	•	SunShare Home Node™ 2.0 (wiki hub): architecture, controls, test plan.
+https://github.com/justindbilyeu/SunShare-TriSource/wiki/SunShare-Home-Node2.0
+
+⸻
+
+Notes on use
+	•	Prefer these as anchor references in build specs, BOMs, and test plans; cite specific sections/figures where possible.
+	•	For homeowner-facing claims (e.g., nitrate/fluoride numbers, cross-connection practices), reference WHO/EPA/NSF entries above.
+
+⸻
+
+
+
 # 📚 Tri-Source Water Node™ — Annotated Bibliography  
 *A curated reference library for the scientific, ecological, and engineering basis of Tri-Source design*
 
